@@ -1,0 +1,5 @@
+perft(1) = 20 nodes (expected 20) in 0.0000s = 7407407 nps
+perft(2) = 400 nodes (expected 400) in 0.0000s = 20725389 nps
+perft(3) = 8902 nodes (expected 8902) in 0.0003s = 33478751 nps
+perft(4) = 197281 nodes (expected 197281) in 0.0057s = 34540409 nps
+perft(5) = 4865609 nodes (expected 4865609) in 0.1330s = 36575469 nps
